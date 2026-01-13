@@ -1,0 +1,21 @@
+body { margin: 0; background: #020617; color: #e5e7eb; font-family: sans-serif; }
+
+.auth-page {
+  height: 100vh; display: flex; justify-content: center; align-items: center;
+}
+
+.auth-card {
+  background: #020617; border: 1px solid #1e293b;
+  padding: 30px; border-radius: 12px; width: 320px;
+}
+
+input {
+  width: 100%; padding: 10px; margin-bottom: 10px;
+  background: #020617; color: white; border: 1px solid #1e293b;
+}
+
+button {
+  width: 100%; padding: 10px;
+  background: #38bdf8; border: none; border-radius: 6px;
+}
+.error { color: red; }
